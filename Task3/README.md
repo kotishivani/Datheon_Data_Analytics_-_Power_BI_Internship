@@ -1,4 +1,4 @@
-# Telco Customer Churn Analysis & Retention Dashboard
+# Customer Cohort & Churn Analytics
 
 ## Project Overview
 
